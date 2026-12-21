@@ -14,7 +14,7 @@ export const products: Product[] = [
     name: "Wireless Headphones",
     price: 2499,
     description: "Premium wireless headphones with immersive sound.",
-    image: "https://placehold.co/600x400?text=Headphones",
+    image: "/products/headphones.webp",
     category: "Electronics",
   },
   {
@@ -22,7 +22,7 @@ export const products: Product[] = [
     name: "Mechanical Keyboard",
     price: 3499,
     description: "A responsive mechanical keyboard for productivity.",
-    image: "https://placehold.co/600x400?text=Keyboard",
+    image: "/products/keyboard.webp",
     category: "Electronics",
   },
   {
@@ -30,7 +30,7 @@ export const products: Product[] = [
     name: "Wireless Mouse",
     price: 1299,
     description: "An ergonomic mouse for everyday use.",
-    image: "https://placehold.co/600x400?text=Mouse",
+    image: "/products/mouse.webp",
     category: "Accessories",
   },
   {
@@ -38,7 +38,7 @@ export const products: Product[] = [
     name: "Smart Watch",
     price: 4999,
     description: "Track your activity and stay connected.",
-    image: "https://placehold.co/600x400?text=Smart+Watch",
+    image: "/products/watch.webp",
     category: "Wearables",
   },
   {
@@ -46,7 +46,7 @@ export const products: Product[] = [
     name: "Bluetooth Speaker",
     price: 1999,
     description: "Portable speaker with rich, clear audio.",
-    image: "https://placehold.co/600x400?text=Speaker",
+    image: "/products/speaker.webp",
     category: "Electronics",
   },
   {
@@ -54,7 +54,7 @@ export const products: Product[] = [
     name: "Travel Backpack",
     price: 1799,
     description: "A spacious backpack for work and travel.",
-    image: "https://placehold.co/600x400?text=Backpack",
+    image: "/products/backpack.webp",
     category: "Lifestyle",
   },
 ];
