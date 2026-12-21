@@ -1,6 +1,7 @@
 
 import Link from "next/link";
-import { Product } from "../data/products";
+import Image from "next/image";
+import type { Product } from "../data/products";
 
 type ProductCardProps = {
   product: Product;
@@ -10,10 +11,12 @@ export default function ProductCard({ product }: ProductCardProps) {
   return (
     <Link href={`/products/${product.id}`}>
       <div className="border rounded-lg p-4 hover:shadow-lg transition">
-        <img
+        <Image
           src={product.image}
           alt={product.name}
-          className="w-full h-48 object-cover rounded-md"
+          width={600}
+          height={400}
+          className="w-full h-80 object-cover rounded-lg"
         />
 
         <h2 className="text-xl font-semibold mt-3">
